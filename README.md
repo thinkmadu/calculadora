@@ -1,5 +1,11 @@
 # Calculadora
-Pequeno projeto feito para exercitar meus conhecimento de html, javascript e css.
 
-## Linguagens utilizadas
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+Um dos meus primeiros projetos web: uma calculadora em HTML, CSS e JavaScript puro, sem biblioteca.
+
+**[Abrir no navegador](https://thinkmadu.github.io/calculadora/)**
+
+<img src="docs/calculadora.png" alt="Calculadora com visor e botões de números e das quatro operações" width="360">
+
+**Limite:** só faz conta com número inteiro, porque lê o visor com `parseInt`.
+
+Fica aqui como registro de onde comecei.
